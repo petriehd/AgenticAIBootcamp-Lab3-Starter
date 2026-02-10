@@ -1,0 +1,17 @@
+{
+  "name": "Lab3-StarterKit",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11", 
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "njpwerner.autodocstring"
+      ]
+    }
+  },
+  "postCreateCommand": "pip3 install --user -r requirements.txt"
+}
